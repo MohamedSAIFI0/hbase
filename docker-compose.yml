@@ -1,0 +1,16 @@
+services:
+    hbase-master:
+        hostname: hbase-master
+        image: blueskyareahm/hbase-base:2.1.3
+        command: master
+
+    hbase-regionserver:
+        hostname: hbase-regionserver
+        image: blueskyareahm/hbase-base:2.1.3
+        command: regionserver
+   
+    zookeeper:
+        hostname: zookeeper
+        image: blueskyareahm/hbase-zookeeper:3.4.13
+        ports:
+          - 2181:2181
